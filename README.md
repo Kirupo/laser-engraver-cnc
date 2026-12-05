@@ -47,7 +47,7 @@ The finished machine was sold.
 | ![Top view](media/photos/20260821_150751.jpg) | ![Mikiyas Elias with the machine](media/photos/20260821_150926.jpg) | ![Kirubel Girma with the machine](media/photos/20260821_150951.jpg) |
 | Gantry over the glass bed | Mikiyas Elias | Kirubel Girma |
 
-Demo video: _pending_ (`media/demo.mp4`, a trimmed 720p clip; the 4K originals are kept out of git).
+Demo video: [`media/demo.mp4`](media/demo.mp4) (18 s, the laser head engraving acrylic; the 4K originals are kept out of git).
 
 ## Simulation
 
